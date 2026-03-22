@@ -1,0 +1,111 @@
+ /* --- FONDO GENERAL --- */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Aquí va la imagen de fondo de toda la web */
+            background-image: url('Gemini_Generated_Image_2x1lo92x1lo92x1l.png'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* --- TU CSS ADAPTADO --- */
+        .hero-section {
+            min-height: 95vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px;
+            /* Fondo blanco traslúcido para que la letra se lea bien sobre tu fondo */
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(5px);
+            margin: 2.5vh; 
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .hero-left, .hero-right {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .hero-left {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 50px;
+        }
+
+        .hero-left img {
+            max-width: 100%;
+            width: 400px;
+            height: 400px; /* Fijamos altura para que sea cuadrada/proporcional */
+            object-fit: cover; /* Evita que la imagen se deforme */
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: opacity 0.5s ease; /* Transición suave para el JS */
+        }
+
+        .hero-right {
+            max-width: 600px;
+        }
+
+        .hero-right h1 {
+            font-size: 3rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        /* Cambiado al color amarillo temático */
+        .hero-right h1 span {
+            color: #f1c40f; 
+        }
+
+        .hero-right h2 {
+            font-size: 1.5rem;
+            color: #d4ac0d; /* Amarillo un poco más oscuro */
+            margin-bottom: 20px;
+        }
+
+        .hero-right p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Botón adaptado a la temática */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #f1c40f;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #d4ac0d;
+            transform: scale(1.05);
+        }
+
+        /* Responsivo para celulares */
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                padding: 20px;
+            }
+            .hero-left {
+                justify-content: center;
+                padding-right: 0;
+                margin-bottom: 20px;
+            }
+            .hero-right h1 {
+                font-size: 2.2rem;
+            }
+        }
